@@ -31,7 +31,7 @@ JOIN skills_dim
 WHERE 
     job_title_short = 'Data Analyst'
     AND salary_year_avg IS NOT NULL
-    AND job_location = 'Anywhere'
+    AND job_location != 'Anywhere'
 GROUP BY skills
 HAVING COUNT(*) >= 10
 ORDER BY avg_salary DESC
