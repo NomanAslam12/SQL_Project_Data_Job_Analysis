@@ -11,7 +11,6 @@ JOIN skills_dim
 WHERE 
     job_title_short = 'Data Analyst'
     AND salary_year_avg IS NOT NULL
-    AND job_location = 'Anywhere'
 GROUP BY skills_dim.skill_id
 HAVING COUNT(skills_job_dim.job_id)  >= 10
 ORDER BY 
