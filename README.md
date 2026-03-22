@@ -69,7 +69,7 @@ ORDER BY est_salary_year_avg DESC
 LIMIT 10
 ```
 ### Key takeaways from the top data analyst roles in 2023:
-![Top Paying Roles](Assets\Project_1.png)
+![Project1](Assets\Project_1.png)
 *Bar chart displaying average yearly salary distribution across the top 10 highest-paying data analyst roles in 2023; generated in Excel from SQL query results*
 
 ### Key Takeaways:
