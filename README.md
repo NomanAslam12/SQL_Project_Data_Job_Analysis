@@ -301,8 +301,8 @@ LIMIT 25;
 | Skill | Demand | Avg Salary | Verdict |
 |---|---|---|---|
 | Python | 236 | $101K | Must-have — highest demand by far |
-| Tableau | 230 | $99K | Must-have — already in your stack |
-| Looker | 49 | $104K | High value — you have work experience |
+| Tableau | 230 | $99K | Must-have  |
+| Looker | 49 | $104K | High value |
 | Snowflake | 37 | $113K | Best salary-to-demand ratio |
 | Azure | 34 | $111K | Best cloud bet for remote |
 | AWS | 32 | $108K | Strong secondary cloud skill |
